@@ -12,7 +12,7 @@ function App() {
   const [loading, setLoading] = useState(false)
   
 
-  const API = 'https://ai-interview-app-1-vlfk.onrender.com';
+  const API = 'https://ai-interview-app-1-vlfk.onrender.com/api/interview';
 
   const GenerateQues =async()=>{
     setLoading(true);
